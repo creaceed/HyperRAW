@@ -1,0 +1,7 @@
+HYPERRAW {
+    global:
+        JNI_OnLoad;
+    local:
+        *;
+};
+

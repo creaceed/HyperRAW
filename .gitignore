@@ -1,0 +1,21 @@
+.DS_Store
+
+# SwiftPM
+.build/
+.swiftpm/
+Package.resolved
+
+# Xcode user state
+*.xcworkspace/xcuserdata/
+*.xcodeproj/xcuserdata/
+*.xcuserdatad/
+*.xcuserstate
+
+# User-managed local binary artifacts
+DESIGN.md
+Vendor/*.xcframework
+!Vendor/README.md
+/Sample/
+
+# Android-specific generated state and local native packages are ignored by
+# Android/.gitignore. Keep the Android sample and Gradle wrapper tracked.

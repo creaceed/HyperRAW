@@ -1,0 +1,10 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">HyperRAW Sample</string>
+    <string name="native_version">Native library loaded:\n%1$s</string>
+    <string name="open_file">Open HyperRAW file</string>
+    <string name="run_smoke_tests">Run library smoke tests</string>
+    <string name="choose_file">Choose a HyperRAW / DNG document to inspect.</string>
+    <string name="loading_file">Loading document and reading metadata…</string>
+    <string name="embedded_preview">Embedded HyperRAW preview</string>
+</resources>

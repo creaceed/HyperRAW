@@ -1,0 +1,18 @@
+.gradle/
+.gradle-agent-home*/
+.idea/
+.kotlin/
+build/
+**/build/
+
+# Generated Android native build state (all modules).
+.cxx/
+.externalNativeBuild/
+
+local.properties
+*.iml
+.DS_Store
+
+# Native dependency packages are machine-local symlinks.
+/hyperraw/native-deps/jxl
+/hyperraw/native-deps/dng-sdk
